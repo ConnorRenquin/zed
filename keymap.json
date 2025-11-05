@@ -7,12 +7,15 @@
 // from the command palette.
 [
   {
+    "context": "Editor && vim_mode == normal",
     "bindings": {
       "shift shift": "file_finder::Toggle",
       "ctrl-h": "workspace::ActivatePaneLeft",
       "ctrl-l": "workspace::ActivatePaneRight",
       "ctrl-k": "workspace::ActivatePaneUp",
-      "ctrl-j": "workspace::ActivatePaneDown"
+      "ctrl-j": "workspace::ActivatePaneDown",
+      "shift-l": "vim::GoToTab",
+      "shift-h": "vim::GoToPreviousTab"
     }
   },
   {
