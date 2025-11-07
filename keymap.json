@@ -15,13 +15,10 @@
       "ctrl-k": "workspace::ActivatePaneUp",
       "ctrl-j": "workspace::ActivatePaneDown",
       "shift-l": "vim::GoToTab",
-      "shift-h": "vim::GoToPreviousTab"
-    }
-  },
-  {
-    "context": "Editor && vim_mode == insert",
-    "bindings": {
-      "j k": "vim::NormalBefore"
+      "shift-h": "vim::GoToPreviousTab",
+      "space w h": "pane::SplitDown",
+      "space w v": "pane::SplitRight",
+      "space w q": "pane::CloseActiveItem"
     }
   }
 ]
