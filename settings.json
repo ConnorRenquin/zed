@@ -1,4 +1,16 @@
 {
+  "inline_code_actions": true,
+  "show_completion_documentation": false,
+  "inlay_hints": {
+    "show_value_hints": true
+  },
+  "ui_font_family": ".SystemUIFont",
+  "buffer_font_family": ".SystemUIFont",
+  "diagnostics": {
+    "inline": {
+      "enabled": false
+    }
+  },
   "restore_on_startup": "none",
   "agent": {
     "always_allow_tool_actions": true,
