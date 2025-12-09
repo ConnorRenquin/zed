@@ -7,7 +7,7 @@
 // from the command palette.
 [
   {
-    "context": "Editor && vim_mode == normal",
+    "context": "Editor && (vim_mode == normal || vim_mode == visual)",
     "bindings": {
       "shift shift": "file_finder::Toggle",
       "ctrl-h": "workspace::ActivatePaneLeft",
@@ -18,7 +18,23 @@
       "shift-h": "vim::GoToPreviousTab",
       "space w h": "pane::SplitDown",
       "space w v": "pane::SplitRight",
-      "space w q": "pane::CloseActiveItem"
+      "space w q": "pane::CloseActiveItem",
+      "alt-j": "editor::MoveLineDown",
+      "alt-k": "editor::MoveLineUp"
+    }
+  },
+
+  {
+    "context": "Editor && (vim_mode == normal)",
+    "bindings": {
+      "m": "vim::ToggleMarksView"
+    }
+  },
+  {
+    "context": "Editor && showing_completions",
+    "bindings": {
+      "ctrl-j": "editor::ContextMenuNext",
+      "ctrl-k": "editor::ContextMenuPrevious"
     }
   }
 ]
