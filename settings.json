@@ -1,4 +1,7 @@
 {
+  "use_autoclose": false,
+  "diagnostics_max_severity": "all",
+  "show_edit_predictions": false,
   "inline_code_actions": true,
   "show_completion_documentation": false,
   "inlay_hints": {
@@ -7,16 +10,17 @@
   "ui_font_family": ".SystemUIFont",
   "buffer_font_family": ".SystemUIFont",
   "diagnostics": {
+    "include_warnings": false,
     "inline": {
-      "enabled": false
+      "enabled": true
     }
   },
   "restore_on_startup": "none",
   "agent": {
-    "always_allow_tool_actions": true,
+    "always_allow_tool_actions": false,
     "default_model": {
       "provider": "anthropic",
-      "model": "claude-sonnet-4-5-thinking-latest"
+      "model": "claude-3-7-sonnet-latest"
     },
     "inline_assistant_model": {
       "provider": "anthropic",
