@@ -1,4 +1,11 @@
 {
+  "snippet_sort_order": "bottom",
+  "relative_line_numbers": "enabled",
+  "indent_guides": {
+    "background_coloring": "disabled",
+    "active_line_width": 10,
+    "line_width": 6
+  },
   "use_autoclose": false,
   "diagnostics_max_severity": "all",
   "show_edit_predictions": false,
