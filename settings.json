@@ -27,7 +27,7 @@
     "always_allow_tool_actions": false,
     "default_model": {
       "provider": "anthropic",
-      "model": "claude-3-7-sonnet-latest"
+      "model": "claude-sonnet-4-5-thinking-latest"
     },
     "inline_assistant_model": {
       "provider": "anthropic",
