@@ -4,7 +4,6 @@
       "shift shift": "file_finder::Toggle"
     }
   },
-
   {
     "context": "Editor && (vim_mode == normal || vim_mode == visual)",
     "bindings": {
@@ -33,6 +32,12 @@
     "bindings": {
       "ctrl-j": "editor::ContextMenuNext",
       "ctrl-k": "editor::ContextMenuPrevious"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "alt alt": "task::Spawn"
     }
   }
 ]
