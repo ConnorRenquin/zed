@@ -1,4 +1,6 @@
 {
+  "completion_menu_scrollbar": "auto",
+  "show_completions_on_input": true,
   "terminal": {
     "toolbar": {
       "breadcrumbs": false
@@ -26,9 +28,11 @@
     "file_icons": false
   },
   "tab_bar": {
+    "show_pinned_tabs_in_separate_row": false,
     "show": true
   },
   "project_panel": {
+    "hide_gitignore": true,
     "bold_folder_labels": true,
     "entry_spacing": "standard",
     "dock": "left",
@@ -59,7 +63,7 @@
   "diagnostics_max_severity": "all",
   "show_edit_predictions": false,
   "inline_code_actions": true,
-  "show_completion_documentation": false,
+  "show_completion_documentation": true,
   "inlay_hints": {
     "show_value_hints": true,
   },
@@ -72,8 +76,10 @@
     },
   },
   "agent": {
+    "profiles": {
+
+    },
     "default_profile": "write",
-    "always_allow_tool_actions": false,
     "default_model": {
       "provider": "anthropic",
       "model": "claude-sonnet-4-5-thinking-latest",
@@ -91,15 +97,16 @@
   "theme": {
     "mode": "dark",
     "light": "One Light",
-    "dark": "Ayu Dark",
+    "dark": "Matugen Dark",
   },
   "status_bar": {
     "experimental.show": false,
   },
   "toolbar": {
-    "breadcrumbs": false,
+    "code_actions": false,
+    "breadcrumbs": true,
     "quick_actions": false,
-    "selections_menu": false,
+    "selections_menu": true,
   },
   "title_bar": {
     "show_menus": false,

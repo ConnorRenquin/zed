@@ -1,0 +1,119 @@
+{
+  "completion_menu_scrollbar": "auto",
+  "show_completions_on_input": true,
+  "terminal": {
+    "toolbar": {
+      "breadcrumbs": false
+    }
+  },
+  "outline_panel": {
+    "button": true
+  },
+  "bottom_dock_layout": "contained",
+  "search": {
+    "center_on_match": true
+  },
+  "show_wrap_guides": true,
+  "rounded_selection": true,
+  "which_key": {
+    "delay_ms": 0,
+    "enabled": true
+  },
+  "autosave": "off",
+  "autoscroll_on_clicks": false,
+  "scroll_beyond_last_line": "one_page",
+  "vertical_scroll_margin": 32.0,
+  "tabs": {
+    "git_status": true,
+    "file_icons": false
+  },
+  "tab_bar": {
+    "show_pinned_tabs_in_separate_row": false,
+    "show": true
+  },
+  "project_panel": {
+    "hide_gitignore": true,
+    "bold_folder_labels": true,
+    "entry_spacing": "standard",
+    "dock": "left",
+    "button": true
+  },
+  "buffer_line_height": {
+    "custom": 1.6180000305175781
+  },
+  "format_on_save": "off",
+  "lsp": {
+    "gopls": {
+      "initialization_options": {
+        "gofumpt": true,
+      },
+    },
+  },
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "snippet_sort_order": "bottom",
+  "relative_line_numbers": "enabled",
+  "indent_guides": {
+    "background_coloring": "disabled",
+    "active_line_width": 10,
+    "line_width": 6,
+  },
+  "use_autoclose": false,
+  "diagnostics_max_severity": "all",
+  "show_edit_predictions": false,
+  "inline_code_actions": true,
+  "show_completion_documentation": true,
+  "inlay_hints": {
+    "show_value_hints": true,
+  },
+  "ui_font_family": "RobotoMono Nerd Font Propo",
+  "buffer_font_family": "RobotoMono Nerd Font Propo",
+  "diagnostics": {
+    "include_warnings": false,
+    "inline": {
+      "enabled": true,
+    },
+  },
+  "agent": {
+    "profiles": {
+
+    },
+    "default_profile": "write",
+    "always_allow_tool_actions": false,
+    "default_model": {
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5-thinking-latest",
+    },
+    "inline_assistant_model": {
+      "provider": "anthropic",
+      "model": "claude-3-5-sonnet-latest",
+    },
+    "model_parameters": [],
+  },
+  "vim_mode": true,
+  "icon_theme": "Zed (Default)",
+  "ui_font_size": 18,
+  "buffer_font_size": 18,
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Matugen Dark",
+  },
+  "status_bar": {
+    "experimental.show": false,
+  },
+  "toolbar": {
+    "code_actions": false,
+    "breadcrumbs": true,
+    "quick_actions": false,
+    "selections_menu": true,
+  },
+  "title_bar": {
+    "show_menus": false,
+    "show_onboarding_banner": false,
+    "show_branch_icon": false,
+    "show_user_picture": false,
+    "show_project_items": true,
+  },
+}
